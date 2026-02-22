@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+
+<html>
+   <head>
+        <title>The Page Layout</title>
+
+   </head> 
+
+   <body>
+        <section id="grid">
+
+            <div class="header">
+                <h1>The Freaks</h1>
+
+                <nav>
+               <a href="1stGrid.html">First Grid</a>
+               <a href="2ndGrid.html">Second Grid</a>
+               <a href="Pagelayout.html">Page Layout</a>
+               </nav>
+
+            </div>
+
+            <div class="middle">
+                <h2>PAGE INFO</h2>
+                <h3>Vampire Hunter D is a dark, atmospheric science-fantasy story set in a distant future where
+                     gothic horror collides with post-apocalyptic technology. The series follows D, a stoic and 
+                     enigmatic half-vampire known as a dhampir, who hunts the very creatures he is descended from
+                     while wandering a decaying world ruled by ancient Nobles. Created by Hideyuki Kikuchi,
+                     Vampire Hunter D is known for its elegant melancholy, minimalist dialogue, and striking blend of horror,
+                     romance, and western influences. Through D’s quiet isolation and moral restraint, the story 
+                     explores themes of identity, immortality, and what it means to remain human in a world long 
+                     past its prime.Vampire Hunter D expands far beyond a simple tale of monster hunting, unfolding
+                      as a richly layered saga where elegance and decay exist side by side. Set in a far-future world 
+                      thousands of years after humanity’s collapse, the series blends gothic castles, desolate
+                       wastelands, and advanced lost technology into a unique science-fantasy landscape. 
+                       At its center is D, a solitary dhampir whose calm demeanor and near-mythic skill contrast 
+                       with the emotional burden of his existence. Feared by humans and despised by vampires, D 
+                       occupies a liminal space between species, making his journey as much an internal struggle 
+                       as a physical one.Created by Hideyuki Kikuchi, the series is marked by restrained, poetic 
+                       prose that emphasizes mood over exposition, allowing silence and atmosphere to carry 
+                       motional weight. Themes of loneliness, forbidden lineage, and the fading of once-great
+                        civilizations recur throughout the novels, giving the world a sense of tragic 
+                        inevitability. The influence of Westerns, classic horror, and romantic fatalism 
+                        shapes the series’ tone, portraying heroism not as glory, but as endurance. Through
+                         D’s quiet compassion and refusal to surrender to his darker nature, Vampire Hunter
+                          D becomes a meditation on identity, morality, and the cost of surviving in a world
+                           that no longer has a place for legends.</h3>
+            </div>
+
+            <div class="bottom">
+                <div>
+
+                </div>
+                <div>
+                </div>
+                <div>
+                </div>
+            </div>
+
+        </section>
+   </body>
+
+</html>
+
+<style>
+            html {
+                background-color: black;
+            }
+
+            #grid {
+                display: grid;
+                grid-template-columns: 1fr 1fr 1fr;
+                grid-template-rows: 200px 200px 200px 200px;
+            }
+
+            #grid div {
+                border: 1px solid black;
+            }
+
+            #grid .header {
+                grid-column: span 3;
+                background-image: url(../images/guts.png);
+                color: white;
+            }
+
+            #grid .middle {
+                grid-column: span 3;
+                grid-row: span 2;
+                background-image: url(../images/vampire.png);
+                color: white;
+            }
+
+            #grid .bottom {
+                grid-column: span 3;
+                background-color: black;
+                display: flex;
+                gap: 30px;
+            }
+
+            #grid .bottom div {
+                height: 100%;
+                width: 100%;
+                background-image: url(../images/angry.png);
+            }
+        </style>
